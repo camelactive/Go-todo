@@ -1,0 +1,49 @@
+body{
+    background-color: antiquewhite;
+    font-size: 34px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+.tasklist{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tasklist .item{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    column-gap: 10px;
+}
+.tasklist .item .text{
+    font-size: 34px;
+}
+.tasklist .item .status{
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    border-radius: 50%;
+}
+.tasklist .item .status-true{
+    background-color: green;
+}
+.tasklist .item .status-false{
+    background-color: red;
+}
+.addtask{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+.addtask form,
+.addtask input,
+.addtask button{
+     font-size: 34px;
+}

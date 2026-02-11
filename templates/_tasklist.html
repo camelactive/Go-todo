@@ -1,0 +1,11 @@
+{{ define "tasklist" }}
+<div class="tasklist">
+    {{ range .Tasks }}
+    <div class="item">
+        <div class="text">{{ .Text }}</div>
+        <a class="status status-{{ .Status }}" href="/toggle?id={{ .Id }}"></a>
+        <a class="delete" href="/delete?id={{ .Id }}">удалить</a>
+    </div>
+    {{ end }}
+</div>
+{{ end }}
